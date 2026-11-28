@@ -72,7 +72,7 @@ npm run build
 
 ### Iconos soportados
 
-- **Redes (`socials[].platform`)**: `instagram`, `tiktok`, `x`, `threads`, `telegram`, `youtube`, `fanvue`, `onlyfans`, `web`, `mail`.
+- **Redes (`socials[].platform`)**: `instagram`, `facebook`, `tiktok`, `x`, `threads`, `telegram`, `youtube`, `fanvue`, `onlyfans`, `web`, `mail`.
 - **Enlaces (`links[].icon`)**: cualquiera de los anteriores más `star` y `play`.
 
 ---

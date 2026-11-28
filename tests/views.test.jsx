@@ -78,6 +78,54 @@ describe('ProfileView', () => {
         expect(avatar).toHaveAttribute('width');
         expect(avatar).toHaveAttribute('height');
     });
+
+    it('renders distinct icon paths for every supported social platform without falling back to web', () => {
+        const platforms = [
+            'instagram',
+            'facebook',
+            'tiktok',
+            'x',
+            'threads',
+            'telegram',
+            'youtube',
+            'fanvue',
+            'onlyfans',
+            'mail',
+        ];
+
+        const profileWithAllSocials = {
+            ...sampleProfile,
+            socials: [
+                ...platforms.map((platform) => ({
+                    platform,
+                    label: `Social ${platform}`,
+                    url:
+                        platform === 'mail'
+                            ? 'mailto:hola@example.com'
+                            : `https://${platform}.example.com`,
+                })),
+                {
+                    platform: 'web',
+                    label: 'Social web',
+                    url: 'https://lunavelvet.example.com',
+                },
+            ],
+        };
+
+        render(<ProfileView profile={profileWithAllSocials} site={site} />);
+
+        const webSvg = screen
+            .getByRole('link', { name: 'Social web' })
+            .querySelector('svg')?.innerHTML;
+        expect(webSvg).toBeTruthy();
+
+        for (const platform of platforms) {
+            const link = screen.getByRole('link', { name: `Social ${platform}` });
+            const iconSvg = link.querySelector('svg')?.innerHTML;
+            expect(iconSvg).toBeTruthy();
+            expect(iconSvg).not.toBe(webSvg);
+        }
+    });
 });
 
 describe('DirectoryView', () => {
