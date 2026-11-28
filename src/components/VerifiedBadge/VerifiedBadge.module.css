@@ -1,0 +1,8 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--profile-accent);
+    vertical-align: middle;
+    flex-shrink: 0;
+}

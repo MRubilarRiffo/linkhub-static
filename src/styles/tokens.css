@@ -1,0 +1,82 @@
+:root {
+    color-scheme: dark;
+
+    --bg-canvas: #0e0d12;
+    --surface-1: #17151e;
+    --surface-2: #211e2b;
+    --border-subtle: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.18);
+    --text-primary: #f5f3f7;
+    --text-secondary: #b3adc0;
+    --text-muted: #8c859b;
+
+    --profile-accent: #d61f69;
+    --profile-accent-ink: #ffffff;
+    --profile-spotlight: color-mix(in srgb, var(--profile-accent) 16%, transparent);
+
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.14);
+    --shadow-featured: 0 10px 28px -8px color-mix(in srgb, var(--profile-accent) 45%, transparent);
+
+    --font-sans:
+        ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+        Arial, sans-serif;
+
+    --text-xl: 1.5rem;
+    --text-md: 1rem;
+    --text-sm: 0.9375rem;
+    --text-xs: 0.8125rem;
+    --text-2xs: 0.75rem;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-full: 9999px;
+
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+    --duration-fast: 160ms;
+}
+
+:root[data-theme='light'],
+[data-theme='light'] {
+    color-scheme: light;
+
+    --bg-canvas: #f7f5f2;
+    --surface-1: #ffffff;
+    --surface-2: #efece7;
+    --border-subtle: rgba(20, 18, 26, 0.09);
+    --border-strong: rgba(20, 18, 26, 0.2);
+    --text-primary: #14121a;
+    --text-secondary: #524d5e;
+    --text-muted: #6e687b;
+
+    --shadow-card: 0 2px 8px rgba(20, 18, 26, 0.05);
+}
+
+:root[data-theme='auto'],
+[data-theme='auto'] {
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root[data-theme='auto'],
+    [data-theme='auto'] {
+        --bg-canvas: #f7f5f2;
+        --surface-1: #ffffff;
+        --surface-2: #efece7;
+        --border-subtle: rgba(20, 18, 26, 0.09);
+        --border-strong: rgba(20, 18, 26, 0.2);
+        --text-primary: #14121a;
+        --text-secondary: #524d5e;
+        --text-muted: #6e687b;
+
+        --shadow-card: 0 2px 8px rgba(20, 18, 26, 0.05);
+    }
+}

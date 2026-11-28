@@ -1,0 +1,133 @@
+[
+    {
+        "slug": "luna-velvet",
+        "displayName": "Luna Velvet",
+        "handle": "@lunavelvet",
+        "bio": "Modelo digital editorial. Sesiones privadas, detrás de cámara y acceso directo.",
+        "avatar": "/avatars/luna-velvet.webp",
+        "verified": true,
+        "active": true,
+        "theme": "dark",
+        "accentColor": "#D61F69",
+        "seo": {
+            "title": "Luna Velvet (@lunavelvet) | LinkHub",
+            "description": "Accede a todos los enlaces oficiales y contenido exclusivo de Luna Velvet.",
+            "ogImage": "/avatars/luna-velvet.webp"
+        },
+        "socials": [
+            {
+                "platform": "instagram",
+                "label": "Instagram de Luna Velvet",
+                "url": "https://instagram.com/lunavelvet"
+            },
+            {
+                "platform": "tiktok",
+                "label": "TikTok de Luna Velvet",
+                "url": "https://tiktok.com/@lunavelvet"
+            },
+            {
+                "platform": "x",
+                "label": "X de Luna Velvet",
+                "url": "https://x.com/lunavelvet"
+            },
+            {
+                "platform": "telegram",
+                "label": "Telegram de Luna Velvet",
+                "url": "https://t.me/lunavelvet"
+            }
+        ],
+        "links": [
+            {
+                "id": "vip-club",
+                "title": "Contenido VIP Exclusivo",
+                "subtitle": "Galerías sin censura y actualizaciones diarias",
+                "url": "https://fanvue.com/lunavelvet",
+                "icon": "star",
+                "featured": true,
+                "badge": "Nuevo"
+            },
+            {
+                "id": "private-sets",
+                "title": "Sets Editorial & Backstage",
+                "subtitle": "Ediciones mensuales en alta resolución",
+                "url": "https://onlyfans.com/lunavelvet",
+                "icon": "play",
+                "featured": false
+            },
+            {
+                "id": "telegram-channel",
+                "title": "Canal Privado de Telegram",
+                "subtitle": "Avisos anticipados y adelantos",
+                "url": "https://t.me/lunavelvet_vip",
+                "icon": "telegram",
+                "featured": false
+            },
+            {
+                "id": "booking",
+                "title": "Colaboraciones y Prensa",
+                "url": "mailto:booking@lunavelvet.example.com",
+                "icon": "mail",
+                "featured": false
+            }
+        ]
+    },
+    {
+        "slug": "aria-nova",
+        "displayName": "Aria Nova",
+        "handle": "@arianova",
+        "bio": "Creadora digital, moda minimalista y estética futurista. Nuevos lanzamientos cada viernes.",
+        "avatar": "/avatars/aria-nova.webp",
+        "verified": true,
+        "active": true,
+        "theme": "light",
+        "accentColor": "#2563EB",
+        "seo": {
+            "title": "Aria Nova (@arianova) | LinkHub",
+            "description": "Portafolio, redes y acceso exclusivo de Aria Nova.",
+            "ogImage": "/avatars/aria-nova.webp"
+        },
+        "socials": [
+            {
+                "platform": "instagram",
+                "label": "Instagram de Aria Nova",
+                "url": "https://instagram.com/arianova"
+            },
+            {
+                "platform": "threads",
+                "label": "Threads de Aria Nova",
+                "url": "https://threads.net/@arianova"
+            },
+            {
+                "platform": "youtube",
+                "label": "YouTube de Aria Nova",
+                "url": "https://youtube.com/@arianova"
+            }
+        ],
+        "links": [
+            {
+                "id": "membership",
+                "title": "Suscripción Estudio Nova",
+                "subtitle": "Acceso completo a lookbooks y presets",
+                "url": "https://fanvue.com/arianova",
+                "icon": "star",
+                "featured": true,
+                "badge": "VIP"
+            },
+            {
+                "id": "portfolio",
+                "title": "Portafolio Web Oficial",
+                "subtitle": "Campañas seleccionadas 2026",
+                "url": "https://arianova.example.com",
+                "icon": "web",
+                "featured": false
+            },
+            {
+                "id": "youtube-vlog",
+                "title": "Canal de YouTube",
+                "url": "https://youtube.com/@arianova",
+                "icon": "youtube",
+                "featured": false
+            }
+        ]
+    }
+]

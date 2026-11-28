@@ -1,0 +1,7 @@
+{
+    "siteName": "LinkHub",
+    "siteUrl": "https://linkhub.example.com",
+    "defaultDescription": "Perfiles oficiales y enlaces verificados en un solo lugar.",
+    "defaultTheme": "dark",
+    "defaultAccentColor": "#D61F69"
+}
