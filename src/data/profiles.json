@@ -1,131 +1,201 @@
 [
     {
-        "slug": "luna-velvet",
-        "displayName": "Luna Velvet",
-        "handle": "@lunavelvet",
-        "bio": "Modelo digital editorial. Sesiones privadas, detrás de cámara y acceso directo.",
-        "avatar": "/avatars/luna-velvet.webp",
+        "slug": "camila-rossi",
+        "displayName": "Camila Rossi",
+        "handle": "@soycamirossi",
+        "bio": "Modelo y creadora digital. Redes oficiales y contenido exclusivo.",
+        "avatar": "/avatars/camila-rossi.webp",
         "verified": true,
         "active": true,
         "theme": "dark",
         "accentColor": "#D61F69",
         "seo": {
-            "title": "Luna Velvet (@lunavelvet) | LinkHub",
-            "description": "Accede a todos los enlaces oficiales y contenido exclusivo de Luna Velvet.",
-            "ogImage": "/avatars/luna-velvet.webp"
+            "title": "Camila Rossi (@soycamirossi) | LinkHub",
+            "description": "Accede a todas las redes sociales y enlaces oficiales de Camila Rossi.",
+            "ogImage": "/avatars/camila-rossi.webp"
         },
         "socials": [
             {
                 "platform": "instagram",
-                "label": "Instagram de Luna Velvet",
-                "url": "https://instagram.com/lunavelvet"
+                "label": "Instagram de Camila Rossi",
+                "url": "https://instagram.com/soycamirossi"
             },
             {
-                "platform": "tiktok",
-                "label": "TikTok de Luna Velvet",
-                "url": "https://tiktok.com/@lunavelvet"
-            },
-            {
-                "platform": "x",
-                "label": "X de Luna Velvet",
-                "url": "https://x.com/lunavelvet"
+                "platform": "facebook",
+                "label": "Facebook de Camila Rossi",
+                "url": "https://facebook.com/1413285758538638"
             },
             {
                 "platform": "telegram",
-                "label": "Telegram de Luna Velvet",
-                "url": "https://t.me/lunavelvet"
+                "label": "Telegram de Camila Rossi",
+                "url": "https://t.me/soycamirossi"
             }
         ],
         "links": [
             {
-                "id": "vip-club",
-                "title": "Contenido VIP Exclusivo",
-                "subtitle": "Galerías sin censura y actualizaciones diarias",
-                "url": "https://fanvue.com/lunavelvet",
-                "icon": "star",
+                "id": "instagram-official",
+                "title": "Instagram Oficial",
+                "subtitle": "@soycamirossi",
+                "url": "https://instagram.com/soycamirossi",
+                "icon": "instagram",
                 "featured": true,
-                "badge": "Nuevo"
+                "badge": "Oficial"
             },
             {
-                "id": "private-sets",
-                "title": "Sets Editorial & Backstage",
-                "subtitle": "Ediciones mensuales en alta resolución",
-                "url": "https://onlyfans.com/lunavelvet",
-                "icon": "play",
-                "featured": false
-            },
-            {
-                "id": "telegram-channel",
-                "title": "Canal Privado de Telegram",
-                "subtitle": "Avisos anticipados y adelantos",
-                "url": "https://t.me/lunavelvet_vip",
+                "id": "telegram-official",
+                "title": "Canal de Telegram",
+                "subtitle": "t.me/soycamirossi",
+                "url": "https://t.me/soycamirossi",
                 "icon": "telegram",
                 "featured": false
             },
             {
-                "id": "booking",
-                "title": "Colaboraciones y Prensa",
-                "url": "mailto:booking@lunavelvet.example.com",
-                "icon": "mail",
+                "id": "facebook-official",
+                "title": "Página de Facebook",
+                "subtitle": "Camila Rossi",
+                "url": "https://facebook.com/1413285758538638",
+                "icon": "facebook",
                 "featured": false
             }
         ]
     },
     {
-        "slug": "aria-nova",
-        "displayName": "Aria Nova",
-        "handle": "@arianova",
-        "bio": "Creadora digital, moda minimalista y estética futurista. Nuevos lanzamientos cada viernes.",
-        "avatar": "/avatars/aria-nova.webp",
+        "slug": "mia-alvarez",
+        "displayName": "Mía Álvarez",
+        "handle": "@soymiaalvarez",
+        "bio": "Modelo y creadora digital. Redes oficiales y contenido exclusivo.",
+        "avatar": "/avatars/mia-alvarez.webp",
         "verified": true,
         "active": true,
-        "theme": "light",
-        "accentColor": "#2563EB",
+        "theme": "dark",
+        "accentColor": "#D61F69",
         "seo": {
-            "title": "Aria Nova (@arianova) | LinkHub",
-            "description": "Portafolio, redes y acceso exclusivo de Aria Nova.",
-            "ogImage": "/avatars/aria-nova.webp"
+            "title": "Mía Álvarez (@soymiaalvarez) | LinkHub",
+            "description": "Accede a todas las redes sociales y enlaces oficiales de Mía Álvarez.",
+            "ogImage": "/avatars/mia-alvarez.webp"
         },
         "socials": [
             {
-                "platform": "instagram",
-                "label": "Instagram de Aria Nova",
-                "url": "https://instagram.com/arianova"
+                "platform": "facebook",
+                "label": "Facebook de Mía Álvarez",
+                "url": "https://www.facebook.com/profile.php?id=1467865789746961"
             },
             {
-                "platform": "threads",
-                "label": "Threads de Aria Nova",
-                "url": "https://threads.net/@arianova"
-            },
-            {
-                "platform": "youtube",
-                "label": "YouTube de Aria Nova",
-                "url": "https://youtube.com/@arianova"
+                "platform": "telegram",
+                "label": "Telegram de Mía Álvarez",
+                "url": "https://t.me/soymiaalvarez"
             }
         ],
         "links": [
             {
-                "id": "membership",
-                "title": "Suscripción Estudio Nova",
-                "subtitle": "Acceso completo a lookbooks y presets",
-                "url": "https://fanvue.com/arianova",
-                "icon": "star",
+                "id": "telegram-official",
+                "title": "Canal de Telegram",
+                "subtitle": "t.me/soymiaalvarez",
+                "url": "https://t.me/soymiaalvarez",
+                "icon": "telegram",
                 "featured": true,
-                "badge": "VIP"
+                "badge": "Oficial"
             },
             {
-                "id": "portfolio",
-                "title": "Portafolio Web Oficial",
-                "subtitle": "Campañas seleccionadas 2026",
-                "url": "https://arianova.example.com",
-                "icon": "web",
+                "id": "facebook-official",
+                "title": "Página de Facebook",
+                "subtitle": "Mía Álvarez",
+                "url": "https://www.facebook.com/profile.php?id=1467865789746961",
+                "icon": "facebook",
                 "featured": false
+            }
+        ]
+    },
+    {
+        "slug": "valeria-montes",
+        "displayName": "Valeria Montes",
+        "handle": "@soyvaleriamontes",
+        "bio": "Modelo y creadora digital. Redes oficiales y contenido exclusivo.",
+        "avatar": "/avatars/valeria-montes.webp",
+        "verified": true,
+        "active": true,
+        "theme": "dark",
+        "accentColor": "#D61F69",
+        "seo": {
+            "title": "Valeria Montes (@soyvaleriamontes) | LinkHub",
+            "description": "Accede a todas las redes sociales y enlaces oficiales de Valeria Montes.",
+            "ogImage": "/avatars/valeria-montes.webp"
+        },
+        "socials": [
+            {
+                "platform": "facebook",
+                "label": "Facebook de Valeria Montes",
+                "url": "https://www.facebook.com/profile.php?id=1594753223714441"
             },
             {
-                "id": "youtube-vlog",
-                "title": "Canal de YouTube",
-                "url": "https://youtube.com/@arianova",
-                "icon": "youtube",
+                "platform": "telegram",
+                "label": "Telegram de Valeria Montes",
+                "url": "https://t.me/soyvaleriamontes"
+            }
+        ],
+        "links": [
+            {
+                "id": "telegram-official",
+                "title": "Canal de Telegram",
+                "subtitle": "t.me/soyvaleriamontes",
+                "url": "https://t.me/soyvaleriamontes",
+                "icon": "telegram",
+                "featured": true,
+                "badge": "Oficial"
+            },
+            {
+                "id": "facebook-official",
+                "title": "Página de Facebook",
+                "subtitle": "Valeria Montes",
+                "url": "https://www.facebook.com/profile.php?id=1594753223714441",
+                "icon": "facebook",
+                "featured": false
+            }
+        ]
+    },
+    {
+        "slug": "natalie-garcia",
+        "displayName": "Natalie Garcia",
+        "handle": "@NatalieGarcia30",
+        "bio": "Modelo y creadora digital. Redes oficiales y contenido exclusivo.",
+        "avatar": "/avatars/natalie-garcia.webp",
+        "verified": true,
+        "active": true,
+        "theme": "dark",
+        "accentColor": "#D61F69",
+        "seo": {
+            "title": "Natalie Garcia (@NatalieGarcia30) | LinkHub",
+            "description": "Accede a todas las redes sociales y enlaces oficiales de Natalie Garcia.",
+            "ogImage": "/avatars/natalie-garcia.webp"
+        },
+        "socials": [
+            {
+                "platform": "facebook",
+                "label": "Facebook de Natalie Garcia",
+                "url": "https://www.facebook.com/profile.php?id=1425062084031341"
+            },
+            {
+                "platform": "telegram",
+                "label": "Telegram de Natalie Garcia",
+                "url": "https://t.me/NatalieGarcia30"
+            }
+        ],
+        "links": [
+            {
+                "id": "telegram-official",
+                "title": "Canal de Telegram",
+                "subtitle": "t.me/NatalieGarcia30",
+                "url": "https://t.me/NatalieGarcia30",
+                "icon": "telegram",
+                "featured": true,
+                "badge": "Oficial"
+            },
+            {
+                "id": "facebook-official",
+                "title": "Página de Facebook",
+                "subtitle": "Natalie Garcia",
+                "url": "https://www.facebook.com/profile.php?id=1425062084031341",
+                "icon": "facebook",
                 "featured": false
             }
         ]
