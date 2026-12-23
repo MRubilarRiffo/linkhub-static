@@ -3,6 +3,7 @@ import { render, screen } from '@testing-library/react';
 import { ProfileView } from '../src/components/ProfileView/ProfileView.jsx';
 import { DirectoryView } from '../src/components/DirectoryView/DirectoryView.jsx';
 import { NotFoundView } from '../src/components/NotFoundView/NotFoundView.jsx';
+import { LinkCard } from '../src/components/LinkCard/LinkCard.jsx';
 
 const site = {
     siteName: 'LinkHub',
@@ -145,5 +146,111 @@ describe('NotFoundView', () => {
 
         const homeLink = screen.getByRole('link', { name: /volver|inicio/i });
         expect(homeLink).toHaveAttribute('href', '/');
+    });
+});
+
+describe('LinkCard ageRestricted variant', () => {
+    const getTrailingSvg = (linkEl) => {
+        const svgs = linkEl.querySelectorAll('svg');
+        return svgs[svgs.length - 1]?.innerHTML;
+    };
+
+    it('renders a VIP badge and lock icon distinct from chevron for ageRestricted links', () => {
+        const { rerender } = render(
+            <LinkCard
+                link={{
+                    id: 'normal',
+                    title: 'Galería abierta',
+                    url: 'https://example.com/galeria',
+                    icon: 'web',
+                }}
+            />,
+        );
+        const normalLink = screen.getByRole('link', { name: /Galería abierta/i });
+        const chevronSvg = getTrailingSvg(normalLink);
+        expect(chevronSvg).toBeTruthy();
+        expect(screen.queryByText(/^VIP$/i)).not.toBeInTheDocument();
+
+        rerender(
+            <LinkCard
+                link={{
+                    id: 'restricted',
+                    title: 'Acceso privado',
+                    url: 'https://example.com/privado',
+                    icon: 'star',
+                    ageRestricted: true,
+                }}
+            />,
+        );
+        const restrictedLink = screen.getByRole('link', { name: /Acceso privado/i });
+        const lockSvg = getTrailingSvg(restrictedLink);
+        expect(lockSvg).toBeTruthy();
+        expect(lockSvg).not.toBe(chevronSvg);
+        expect(screen.getByText('VIP')).toBeInTheDocument();
+        expect(restrictedLink).toHaveAttribute('target', '_blank');
+        expect(restrictedLink).toHaveAttribute('rel', 'noopener noreferrer');
+    });
+
+    it('keeps custom badge alongside VIP and lock icon when featured and ageRestricted', () => {
+        render(
+            <LinkCard
+                link={{
+                    id: 'normal-ref',
+                    title: 'Enlace base',
+                    url: 'https://example.com/base',
+                    icon: 'web',
+                }}
+            />,
+        );
+        const chevronSvg = getTrailingSvg(screen.getByRole('link', { name: /Enlace base/i }));
+
+        render(
+            <LinkCard
+                link={{
+                    id: 'featured-restricted',
+                    title: 'Canal exclusivo',
+                    url: 'https://example.com/canal',
+                    icon: 'fanvue',
+                    featured: true,
+                    badge: 'Oficial',
+                    ageRestricted: true,
+                }}
+            />,
+        );
+
+        const featuredLink = screen.getByRole('link', { name: /Canal exclusivo/i });
+        expect(screen.getByText('Oficial')).toBeInTheDocument();
+        expect(screen.getByText('VIP')).toBeInTheDocument();
+        const lockSvg = getTrailingSvg(featuredLink);
+        expect(lockSvg).toBeTruthy();
+        expect(lockSvg).not.toBe(chevronSvg);
+    });
+
+    it('does not duplicate the VIP badge when custom badge is already VIP (case-insensitive)', () => {
+        const { rerender } = render(
+            <LinkCard
+                link={{
+                    id: 'dup-upper',
+                    title: 'Sala privada',
+                    url: 'https://example.com/sala',
+                    badge: 'VIP',
+                    ageRestricted: true,
+                }}
+            />,
+        );
+        expect(screen.getAllByText(/^vip$/i)).toHaveLength(1);
+
+        rerender(
+            <LinkCard
+                link={{
+                    id: 'dup-lower',
+                    title: 'Sala privada',
+                    url: 'https://example.com/sala',
+                    badge: ' vip ',
+                    ageRestricted: true,
+                }}
+            />,
+        );
+        expect(screen.getAllByText(/^vip$/i)).toHaveLength(1);
     });
 });

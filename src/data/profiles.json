@@ -43,10 +43,11 @@
             {
                 "id": "telegram-official",
                 "title": "Canal de Telegram",
-                "subtitle": "t.me/+KsXsZr5XljVmMGIx",
+                "subtitle": "",
                 "url": "https://t.me/+KsXsZr5XljVmMGIx",
                 "icon": "telegram",
-                "featured": false
+                "featured": false,
+                "ageRestricted": true
             },
             {
                 "id": "facebook-official",

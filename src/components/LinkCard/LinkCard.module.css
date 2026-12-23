@@ -1,4 +1,6 @@
 .card {
+    position: relative;
+    overflow: hidden;
     display: flex;
     align-items: center;
     gap: var(--space-3);
@@ -20,14 +22,26 @@
     border-color: var(--border-strong);
 }
 
-.featured {
+.restricted {
+    background-color: color-mix(in srgb, var(--profile-accent) 7%, var(--surface-1));
+    border-color: color-mix(in srgb, var(--profile-accent) 38%, var(--border-subtle));
+}
+
+.restricted:hover {
+    background-color: color-mix(in srgb, var(--profile-accent) 11%, var(--surface-2));
+    border-color: color-mix(in srgb, var(--profile-accent) 56%, var(--border-strong));
+}
+
+.featured,
+.restricted.featured {
     background-color: var(--profile-accent);
     border-color: transparent;
     color: var(--profile-accent-ink);
     box-shadow: var(--shadow-featured);
 }
 
-.featured:hover {
+.featured:hover,
+.restricted.featured:hover {
     background-color: var(--profile-accent);
     border-color: transparent;
     filter: brightness(1.06);
@@ -87,6 +101,25 @@
     color: var(--profile-accent-ink);
 }
 
+.restrictedBadge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px var(--space-2);
+    border-radius: var(--radius-full);
+    font-size: var(--text-2xs);
+    font-weight: 600;
+    line-height: 1.2;
+    background-color: color-mix(in srgb, var(--profile-accent) 18%, transparent);
+    color: var(--text-primary);
+    border: 1px solid color-mix(in srgb, var(--profile-accent) 45%, transparent);
+}
+
+.featured .restrictedBadge {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: var(--profile-accent-ink);
+    border-color: transparent;
+}
+
 .subtitle {
     font-size: var(--text-xs);
     line-height: 1.35;
@@ -125,11 +158,62 @@
     .card:active {
         transform: scale(0.985);
     }
+
+    .restricted::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+            110deg,
+            transparent 25%,
+            color-mix(in srgb, var(--profile-accent) 16%, transparent) 44%,
+            rgba(255, 255, 255, 0.14) 50%,
+            color-mix(in srgb, var(--profile-accent) 16%, transparent) 56%,
+            transparent 75%
+        );
+        transform: translateX(-120%);
+        opacity: 0;
+        animation: restrictedSheen 4.5s var(--ease-standard) infinite;
+    }
+
+    .restricted.featured::after {
+        background: linear-gradient(
+            110deg,
+            transparent 25%,
+            rgba(255, 255, 255, 0.24) 50%,
+            transparent 75%
+        );
+    }
+
+    @keyframes restrictedSheen {
+        0% {
+            transform: translateX(-120%);
+            opacity: 0;
+        }
+
+        6% {
+            opacity: 1;
+        }
+
+        26% {
+            transform: translateX(120%);
+            opacity: 1;
+        }
+
+        30%,
+        100% {
+            transform: translateX(120%);
+            opacity: 0;
+        }
+    }
 }
 
 @media (forced-colors: active) {
     .card,
-    .featured {
+    .restricted,
+    .featured,
+    .restrictedBadge {
         border: 1px solid ButtonText;
     }
 }

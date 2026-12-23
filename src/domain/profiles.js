@@ -61,6 +61,9 @@ function validateLinks(links, context) {
         assertNonEmptyString(link?.id, 'id', itemContext);
         assertNonEmptyString(link?.title, 'title', itemContext);
         assertSafeUrl(link?.url, itemContext);
+        if (link?.ageRestricted !== undefined && typeof link.ageRestricted !== 'boolean') {
+            throw new Error(`El campo "ageRestricted" debe ser booleano en ${itemContext}.`);
+        }
     }
 }
 

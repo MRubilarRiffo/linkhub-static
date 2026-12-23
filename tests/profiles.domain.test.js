@@ -96,6 +96,40 @@ describe('validateProfiles', () => {
         ]);
         expect(result[0].links[0].url).toBe('mailto:hola@example.com');
     });
+
+    it('accepts boolean or omitted ageRestricted on links', () => {
+        const result = validateProfiles([
+            {
+                ...validProfile,
+                links: [
+                    { id: 'vip', title: 'VIP', url: 'https://fanvue.com/luna', ageRestricted: true },
+                    { id: 'sf', title: 'Safe', url: 'https://example.com', ageRestricted: false },
+                    { id: 'def', title: 'Default', url: 'https://example.com/def' },
+                ],
+            },
+        ]);
+        expect(result[0].links.map((l) => l.ageRestricted)).toEqual([true, false, undefined]);
+    });
+
+    it('throws when ageRestricted is not a boolean', () => {
+        for (const invalidValue of ['yes', 1, null]) {
+            expect(() =>
+                validateProfiles([
+                    {
+                        ...validProfile,
+                        links: [
+                            {
+                                id: 'bad',
+                                title: 'Bad',
+                                url: 'https://example.com',
+                                ageRestricted: invalidValue,
+                            },
+                        ],
+                    },
+                ]),
+            ).toThrow(/ageRestricted/i);
+        }
+    });
 });
 
 describe('getActiveProfiles & findProfileBySlug', () => {
