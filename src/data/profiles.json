@@ -28,7 +28,7 @@
             {
                 "platform": "telegram",
                 "label": "Telegram de Camila Rossi",
-                "url": "https://t.me/soycamirossi"
+                "url": "https://t.me/+KsXsZr5XljVmMGIx"
             }
         ],
         "links": [
@@ -44,8 +44,8 @@
             {
                 "id": "telegram-official",
                 "title": "Canal de Telegram",
-                "subtitle": "t.me/soycamirossi",
-                "url": "https://t.me/soycamirossi",
+                "subtitle": "t.me/+KsXsZr5XljVmMGIx",
+                "url": "https://t.me/+KsXsZr5XljVmMGIx",
                 "icon": "telegram",
                 "featured": false
             },
