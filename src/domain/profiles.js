@@ -140,7 +140,7 @@ function toAbsoluteUrl(siteUrl, pathOrUrl) {
  * Builds title, description, canonical URL, and OpenGraph metadata for a profile page.
  */
 export function buildProfileMeta(profile, site) {
-    const siteName = site?.siteName ?? 'LinkHub';
+    const siteName = site?.siteName ?? 'Nuvlo';
     const seo = profile.seo ?? {};
     const title = seo.title ?? `${profile.displayName} (${profile.handle}) | ${siteName}`;
     const description = seo.description ?? profile.bio ?? site?.defaultDescription ?? '';
@@ -160,7 +160,7 @@ export function buildProfileMeta(profile, site) {
  * Builds metadata for the public directory page ("/").
  */
 export function buildDirectoryMeta(site) {
-    const siteName = site?.siteName ?? 'LinkHub';
+    const siteName = site?.siteName ?? 'Nuvlo';
     return {
         title: siteName,
         description: site?.defaultDescription ?? '',
@@ -174,7 +174,7 @@ export function buildDirectoryMeta(site) {
  * Builds metadata for the static 404 page.
  */
 export function buildNotFoundMeta(site) {
-    const siteName = site?.siteName ?? 'LinkHub';
+    const siteName = site?.siteName ?? 'Nuvlo';
     return {
         title: `Perfil no encontrado | ${siteName}`,
         description: 'El perfil solicitado no existe o ya no está disponible.',

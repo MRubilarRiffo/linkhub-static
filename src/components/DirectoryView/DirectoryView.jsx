@@ -21,7 +21,7 @@ export function DirectoryView({ profiles, site }) {
         >
             <div className={styles.shell}>
                 <header className={styles.header}>
-                    <h1 className={styles.title}>{site?.siteName ?? 'LinkHub'}</h1>
+                    <h1 className={styles.title}>{site?.siteName ?? 'Nuvlo'}</h1>
                     {site?.defaultDescription ? (
                         <p className={styles.description}>{site.defaultDescription}</p>
                     ) : null}

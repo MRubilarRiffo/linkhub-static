@@ -50,7 +50,7 @@ export function ProfileView({ profile, site }) {
 
                 <footer className={styles.footer}>
                     <a href="/" className={styles.brandLink}>
-                        {site?.siteName ?? 'LinkHub'}
+                        {site?.siteName ?? 'Nuvlo'}
                     </a>
                 </footer>
             </div>
