@@ -82,18 +82,19 @@
             {
                 "platform": "telegram",
                 "label": "Telegram de Mía Álvarez",
-                "url": "https://t.me/soymiaalvarez"
+                "url": "https://t.me/+rrSbJOfC-8I3NTBh"
             }
         ],
         "links": [
             {
                 "id": "telegram-official",
                 "title": "Canal de Telegram",
-                "subtitle": "t.me/soymiaalvarez",
-                "url": "https://t.me/soymiaalvarez",
+                "subtitle": "t.me/+rrSbJOfC-8I3NTBh",
+                "url": "https://t.me/+rrSbJOfC-8I3NTBh",
                 "icon": "telegram",
                 "featured": true,
-                "badge": "Oficial"
+                "badge": "Oficial",
+                "ageRestricted": true
             },
             {
                 "id": "facebook-official",
@@ -128,18 +129,19 @@
             {
                 "platform": "telegram",
                 "label": "Telegram de Valeria Montes",
-                "url": "https://t.me/soyvaleriamontes"
+                "url": "https://t.me/+4ZW2BT4tEfUxYzRh"
             }
         ],
         "links": [
             {
                 "id": "telegram-official",
                 "title": "Canal de Telegram",
-                "subtitle": "t.me/soyvaleriamontes",
-                "url": "https://t.me/soyvaleriamontes",
+                "subtitle": "t.me/+4ZW2BT4tEfUxYzRh",
+                "url": "https://t.me/+4ZW2BT4tEfUxYzRh",
                 "icon": "telegram",
                 "featured": true,
-                "badge": "Oficial"
+                "badge": "Oficial",
+                "ageRestricted": true
             },
             {
                 "id": "facebook-official",
